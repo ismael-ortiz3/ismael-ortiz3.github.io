@@ -319,6 +319,27 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
 .dl{display:flex; flex-wrap:wrap; gap:12px; margin-top:12px; --btn-fill:var(--field-a); --btn-on:#fff}
 .dl .btn{border-color:var(--field-line)}
 
+/* press */
+.press{padding-block:var(--sp-2xl)}
+.press-grid{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:clamp(12px, 1.4vw, 20px); margin-top:var(--sp-xl)}
+@media (max-width:820px){ .press-grid{grid-template-columns:1fr} }
+.clip{display:flex; flex-direction:column; gap:16px; padding:clamp(24px, 3vw, 40px); border:1px solid var(--border); border-radius:var(--radius); background:var(--surface); color:inherit; text-decoration:none; min-width:0; transition:transform .5s var(--ease-out), box-shadow .5s var(--ease-out), border-color .3s}
+@media (hover:hover){ .clip:hover{transform:translateY(-3px); border-color:var(--accent); box-shadow:0 14px 36px oklch(0.2 0.02 248 / 0.08)} .clip:hover .read span{transform:translate(2px,-2px)} }
+.clip .src{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
+.clip .src b{font-weight:500; color:var(--ink-2)}
+.clip blockquote{margin:0; font-family:var(--f-display); font-style:italic; font-weight:300; font-size:clamp(1.4rem, 1.4vw + .8rem, 2rem); line-height:1.16; letter-spacing:-0.02em; color:var(--accent)}
+.clip .fig{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap}
+.clip .fig b{font-family:var(--f-display); font-weight:300; font-size:clamp(2.6rem, 4vw, 3.6rem); line-height:1; letter-spacing:-0.03em; color:var(--accent); font-variant-numeric:lining-nums}
+.clip .fig span{color:var(--ink-2); max-width:24ch; line-height:1.35}
+.clip h3{font-size:var(--t-h3); line-height:1.2; letter-spacing:-0.015em}
+.clip p{color:var(--ink-2); font-size:var(--t-sm)}
+.clip .read{margin-top:auto; padding-top:14px; border-top:1px solid var(--border); font-family:var(--f-mono); font-size:.8125rem; color:var(--accent)}
+.clip .read span{display:inline-block; transition:transform .3s var(--ease-out)}
+.honors a, .stage .ref a.int{color:var(--accent); text-decoration:none}
+@media (hover:hover){ .honors a:hover{text-decoration:underline} }
+.pub .links{display:flex; flex-direction:column; gap:6px; align-items:flex-end}
+@media (max-width:640px){ .pub .links{flex-direction:row; gap:16px; align-items:center} }
+
 /* floating wayfinding: left rail (desktop) + bottom pill (TOP, and Sections on phones/tablets); shown after leaving the hero */
 .rail, .pill{opacity:0; visibility:hidden; transition:opacity .45s var(--ease-out), transform .45s var(--ease-out), visibility 0s linear .45s}
 .rail.show, .pill.show{visibility:visible; transition:opacity .45s var(--ease-out), transform .45s var(--ease-out), visibility 0s}
@@ -379,6 +400,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
     <ul>
       <li class="hide-sm"><a class="l" href="#fit">Where I fit</a></li>
       <li><a class="l" href="#research">Research</a></li>
+      <li><a class="l" href="#press">In the press</a></li>
       <li><a class="l" href="#publications">Publications</a></li>
       <li><a class="l" href="#experience">Experience</a></li>
       <li><a class="l" href="#contact">Contact</a></li>
@@ -393,7 +415,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
     <div class="id rise"><img class="portrait" src="headshot.jpg" alt="Ismael Ortiz" width="132" height="132"><p class="label">PhD, Bioengineering · Rice University<br>Defending November 2026</p></div>
     <h1><span class="ln rise d1">Ismael</span><span class="ln rise d2">Ortiz</span></h1>
     <p class="statement rise d3">I study how cancer cells leave a tumor and <em>survive the bloodstream</em>.</p>
-    <p class="sub rise d4">Six years running a fellowship-funded research program in cancer metabolism, transcriptomics and mechanobiology. Now looking for roles in life sciences consulting, biotech venture scouting and industry R&amp;D.</p>
+    <p class="sub rise d4">For six years I've run a fellowship-funded research program in cancer metabolism, transcriptomics and mechanobiology. I'm now looking for roles in life sciences consulting, biotech venture scouting and industry R&amp;D.</p>
     <div class="actions rise d5">
       <a class="btn solid" href="#contact">Get in touch <span class="arr">→</span></a>
       <a class="btn" href="https://www.linkedin.com/in/ismaelortiz3" target="_blank" rel="noopener">
@@ -431,7 +453,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
       <article class="cell lead reveal">
         <span class="label">The short version</span>
         <p class="big">I take a messy biological question, turn it into a plan, run it, and <em>explain the answer</em> to people outside the field.</p>
-        <p class="small">That is the core of a consulting engagement, a diligence call and an R&amp;D program. Here is the evidence for each.</p>
+        <p class="small">Consulting, diligence and R&amp;D all ask for that. The cards show where I've done it.</p>
       </article>
       <article class="cell c reveal">
         <span class="label"><span class="n">A</span> · Consulting</span>
@@ -449,14 +471,14 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
         <p>I read across oncology, immunology, metabolism and mechanobiology and can tell a strong result from a weak one.</p>
         <ul>
           <li>Won competitive funding from NSF, the Ford Foundation and NIH</li>
-          <li>Synthesized an emerging field in a review for <i>EMBO Reports</i></li>
+          <li>Wrote a review for <i>EMBO Reports</i> on how mechanical forces change cell metabolism</li>
           <li>Built a cross-university partnership on a wastewater-recovery reactor</li>
         </ul>
       </article>
       <article class="cell c reveal" style="grid-column:span 6">
         <span class="label"><span class="n">C</span> · Industry R&amp;D</span>
         <h3>Design and run the experiment</h3>
-        <p>I build models of the tumor environment and pair them with quantitative readouts and reproducible analysis: 3D culture, hydrogels, flow systems and Seahorse metabolic assays, analyzed with R and MATLAB pipelines my lab adopted. I also recruited and led a team of five student researchers.</p>
+        <p>I build lab models of tumors and the forces around them, using 3D cultures, hydrogels and flow systems. I measure how the cells respond with Seahorse metabolic assays and RNA sequencing, and analyze the data in R and MATLAB pipelines that my lab now uses. I also recruited and led a team of five student researchers.</p>
       </article>
     </div>
   </div>
@@ -494,17 +516,42 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
           <span class="label">Entering circulation</span>
           <h3>Who survives the bloodstream</h3>
           <p>Using flow systems that reproduce the forces in blood vessels, I showed that shear stress acts as a filter. It enriches for mesenchymal-like circulating tumor cells, the more invasive phenotype, through mechanical selection.</p>
-          <p class="ref">First author · <i>Journal of Cell Science</i>, 2026 · <a href="https://doi.org/10.1242/jcs.265092" target="_blank" rel="noopener">DOI ↗</a></p>
+          <p class="ref">First author · <i>Journal of Cell Science</i>, 2026 · <a href="https://doi.org/10.1242/jcs.265092" target="_blank" rel="noopener">DOI ↗</a> · <a class="int" href="https://journals.biologists.com/jcs/article/139/23/jcs265448/373651/First-person-Ismael-Ortiz" target="_blank" rel="noopener">Author interview ↗</a></p>
         </article>
         <article class="stage" data-s="3">
           <div class="num">03</div>
           <span class="label">Adapting to flow</span>
           <h3>How survivors refuel</h3>
           <p>Suspension drains a cell's energy. With Seahorse extracellular flux analysis I found that shear activates calcium ion channels, which drive the cell's recovery of ATP. I also wrote a review of how mechanical forces shape cell metabolism.</p>
-          <p class="ref">First author · manuscript in preparation · review in <i>EMBO Reports</i>, 2026</p>
+          <p class="ref">First author · manuscript in preparation · review in <i>EMBO Reports</i>, 2026 · <a href="https://doi.org/10.1038/s44319-026-00795-4" target="_blank" rel="noopener">DOI ↗</a></p>
         </article>
       </div>
       <p class="also">Related work in tumor immunology measured how engineered liposomes attached to T cells hold up as the cells invade tissue (co-first author, <i>Journal of Immunological Methods</i>, 2024). Earlier studies cover how tissue density and tension shape cancer cell migration and energy use (<i>PNAS</i>, <i>Biomaterials</i>, <i>iScience</i>).</p>
+    </div>
+  </div>
+</section>
+
+<section class="press" id="press">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="label">In the press</span>
+      <h2 class="h2">Articles about <em>my work</em></h2>
+    </div>
+    <div class="press-grid">
+      <a class="clip reveal" href="https://journals.biologists.com/jcs/article/139/23/jcs265448/373651/First-person-Ismael-Ortiz" target="_blank" rel="noopener">
+        <span class="src label"><b>Journal of Cell Science</b><span>Dec 2026 · Interview</span></span>
+        <blockquote>“Being an immigrant with a single mother, my mom was always the biggest influence in my life.”</blockquote>
+        <h3>First person – Ismael Ortiz</h3>
+        <p>The journal interviewed me about which physical and genetic traits help cancer cells survive blood flow, my key vimentin experiment, and my plans after the PhD.</p>
+        <span class="read">Read the interview <span>↗</span></span>
+      </a>
+      <a class="clip reveal" href="https://engineering.vanderbilt.edu/2023/02/07/biomedical-engineering-graduate-student-is-a-ford-foundation-fellow/" target="_blank" rel="noopener">
+        <span class="src label"><b>Vanderbilt School of Engineering</b><span>Feb 2023 · News</span></span>
+        <div class="fig"><b>4–5%</b><span>success rate for the Ford Foundation Predoctoral Fellowship</span></div>
+        <h3>Biomedical engineering graduate student is a Ford Foundation Fellow</h3>
+        <p>I was the first School of Engineering student among Vanderbilt's 17 Ford Fellows. The National Academies runs the fellowship, which pays for three years of graduate study.</p>
+        <span class="read">Read the story <span>↗</span></span>
+      </a>
     </div>
   </div>
 </section>
@@ -514,7 +561,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
     <div class="pubhead">
       <div class="sec-head reveal">
         <span class="label">Publications</span>
-        <h2 class="h2">Selected work</h2>
+        <h2 class="h2">Papers</h2>
       </div>
       <div class="filters" role="group" aria-label="Filter publications">
         <button class="chip" id="f-all" aria-pressed="true" data-f="all">All</button>
@@ -526,7 +573,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
         <h3>Fluid shear stress enriches mesenchymal circulating tumor cells through mechanical selection</h3>
         <p class="au"><b>I. Ortiz</b>, V.L. Dunagan, J.D. Greenlee, K.M. Young, J.V. Hernandez, P.V. Taufalele, M. Lopez-Cavestany, W. Wang, F. Bordeleau, M.R. King, C.A. Reinhart-King</p>
         <p class="meta"><span class="jr">Journal of Cell Science</span><span class="tag">First author</span></p></div>
-        <a class="doi" href="https://doi.org/10.1242/jcs.265092" target="_blank" rel="noopener">DOI <span>↗</span></a></li>
+        <span class="links"><a class="doi" href="https://doi.org/10.1242/jcs.265092" target="_blank" rel="noopener">DOI <span>↗</span></a><a class="doi" href="https://journals.biologists.com/jcs/article/139/23/jcs265448/373651/First-person-Ismael-Ortiz" target="_blank" rel="noopener">Interview <span>↗</span></a></span></li>
       <li class="pub" data-first="1"><span class="yr">2026</span><div>
         <h3>Transcriptional heterogeneity underlying cancer cell migration converges on shared regulatory programs</h3>
         <p class="au"><b>I. Ortiz*</b>, P.V. Taufalele*, V.L. Dunagan, L.A. Hapach, J. Wang, Q. Liu, C.A. Reinhart-King</p>
@@ -645,7 +692,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="label">Experience</span>
-      <h2 class="h2">Where the work happened</h2>
+      <h2 class="h2">Positions</h2>
     </div>
     <ol class="xp">
       <li class="reveal">
@@ -654,10 +701,10 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
           <h3>Graduate Researcher, Reinhart-King Laboratory</h3>
           <p class="org">Rice University and Vanderbilt University</p>
           <ul>
-            <li>Set the direction of a fellowship-funded research program on cancer cell metabolism and tumor cell survival, from the question to the analysis plan.</li>
-            <li>Built reproducible R and MATLAB pipelines for high-volume sequencing data that the lab adopted.</li>
+            <li>Designed and ran a fellowship-funded research program on how tumor cells survive in circulation, from choosing the questions to planning the analysis.</li>
+            <li>Wrote R and MATLAB pipelines for large sequencing datasets that the rest of the lab now uses.</li>
             <li>Recruited and led a team of a master's student, three undergraduates and a high school student. The high school student went on to first authorship on a peer-reviewed paper.</li>
-            <li>Drove a three-lab, multi-institution collaboration to a completed manuscript.</li>
+            <li>Coordinated three labs at different universities to finish a joint manuscript.</li>
           </ul>
         </div>
       </li>
@@ -667,8 +714,8 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
           <h3>SyBBURE Searle Graduate Fellow</h3>
           <p class="org">Vanderbilt University undergraduate research program</p>
           <ul>
-            <li>One of a small group of fellows guiding a program of about 50 undergraduate researchers.</li>
-            <li>Led a team of 4–5 students each week through project scoping, road mapping and delivery of working prototypes.</li>
+            <li>One of a few graduate fellows advising a program of about 50 undergraduate researchers.</li>
+            <li>Met weekly with a team of 4–5 students to plan their project, set milestones and build working prototypes.</li>
           </ul>
         </div>
       </li>
@@ -688,7 +735,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
           <h3>Undergraduate Researcher, Water Quality Engineering Laboratory</h3>
           <p class="org">University of Miami · Advisor James D. Englehardt, PhD</p>
           <ul>
-            <li>Brokered a partnership with Florida International University and co-developed a flow reactor that recovers nitrogen and phosphorus from municipal wastewater, aiming to lower the cost of fertilizer production.</li>
+            <li>Set up a partnership with Florida International University and helped build a flow reactor that recovers nitrogen and phosphorus from city wastewater, which could make fertilizer cheaper to produce.</li>
           </ul>
         </div>
       </li>
@@ -707,7 +754,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="label">Toolkit &amp; honors</span>
-      <h2 class="h2">Methods, and who funded them</h2>
+      <h2 class="h2">Methods and awards</h2>
     </div>
     <div class="two">
       <div class="kit">
@@ -721,7 +768,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
         <span class="label">Selected honors</span>
         <ul>
           <li><span>2022–2025</span><span>NSF Graduate Research Fellowship</span></li>
-          <li><span>2022–2025</span><span>Ford Foundation Predoctoral Fellowship</span></li>
+          <li><span>2022–2025</span><span>Ford Foundation Predoctoral Fellowship<small>First Vanderbilt engineering student to receive it · <a href="https://engineering.vanderbilt.edu/2023/02/07/biomedical-engineering-graduate-student-is-a-ford-foundation-fellow/" target="_blank" rel="noopener">Read the story ↗</a></small></span></li>
           <li><span>2021</span><span>Richard Bennet/Dorothy Danforth Compton Prize<small>Best first-year science and engineering research proposal, Vanderbilt</small></span></li>
           <li><span>2020–2022</span><span>NIH Diversity Supplement Award</span></li>
           <li><span>2020–2023</span><span>Provost's Graduate Fellow</span></li>
@@ -736,7 +783,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
   <div class="wrap top">
     <div class="sec-head reveal">
       <span class="label">Beyond the lab</span>
-      <h2 class="h2">Storytelling, mentoring and a stint in a <em>bird costume</em></h2>
+      <h2 class="h2">Outside <em>research</em></h2>
     </div>
     <div class="strip-ctrl" aria-label="Scroll cards">
       <button type="button" id="prev" aria-label="Previous">←</button>
@@ -748,24 +795,24 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
       <article>
         <span class="label"><span class="n">Film</span></span>
         <h3>Documentary filmmaker</h3>
-        <p>Directed and edited <i>Independence with Autism</i> for South Florida PBS.</p>
+        <p>I directed and edited <i>Independence with Autism</i>, a documentary for South Florida PBS.</p>
         <a href="https://www.youtube.com/watch?v=nCU8RRaSiAA" target="_blank" rel="noopener">Watch the film ↗</a>
       </article>
       <article>
         <span class="label"><span class="n">Brand</span></span>
         <h3>Sebastian the Ibis</h3>
-        <p>Served as the University of Miami mascot and marketing intern, representing the brand at games, events and commercials.</p>
+        <p>I was the University of Miami's mascot and a marketing intern. I performed at games and events and appeared in commercials.</p>
         <a href="https://miamihurricanes.com/news/2020/04/07/being-sebastian" target="_blank" rel="noopener">Read the story ↗</a>
       </article>
       <article>
         <span class="label"><span class="n">Service</span></span>
         <h3>Camp Kesem</h3>
-        <p>Counselor and fundraiser for a free summer camp for kids whose parents have or had cancer, later on the Vanderbilt chapter's alumni advisory board.</p>
+        <p>I was a counselor and fundraiser at Camp Kesem, a free summer camp for kids whose parents have or had cancer. I later joined the Vanderbilt chapter's alumni advisory board.</p>
       </article>
       <article>
         <span class="label"><span class="n">Mentoring</span></span>
         <h3>Mentoring &amp; outreach</h3>
-        <p>Mentor in Vanderbilt's BME program for underrepresented students. Taught science to elementary students and gave guest lectures at Glencliff High School in Nashville.</p>
+        <p>I mentored students in Vanderbilt's biomedical engineering program for underrepresented students, taught science to elementary schoolers and gave guest lectures at Glencliff High School in Nashville.</p>
       </article>
     </div>
   </div>
@@ -797,6 +844,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
   <ol>
       <li><a href="#fit" data-sec="fit"><span>Where I fit</span></a></li>
       <li><a href="#research" data-sec="research"><span>Research</span></a></li>
+      <li><a href="#press" data-sec="press"><span>In the press</span></a></li>
       <li><a href="#publications" data-sec="publications"><span>Publications</span></a></li>
       <li><a href="#presentations" data-sec="presentations"><span>Presentations</span></a></li>
       <li><a href="#experience" data-sec="experience"><span>Experience</span></a></li>
@@ -810,6 +858,7 @@ a.stat{color:inherit; text-decoration:none; transition:background .3s var(--ease
     <ol>
         <li><a href="#fit" data-sec="fit">Where I fit</a></li>
         <li><a href="#research" data-sec="research">Research</a></li>
+        <li><a href="#press" data-sec="press">In the press</a></li>
         <li><a href="#publications" data-sec="publications">Publications</a></li>
         <li><a href="#presentations" data-sec="presentations">Presentations</a></li>
         <li><a href="#experience" data-sec="experience">Experience</a></li>
@@ -921,7 +970,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.addEventListener('keydown',e=>{ if(e.key==='Escape') close(); });
   const links=document.querySelectorAll('[data-sec]');
   const io=new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ const id=en.target.id; links.forEach(a=>a.classList.toggle('on', a.dataset.sec===id)); } }); },{rootMargin:'-45% 0px -50% 0px'});
-  ['fit','research','publications','presentations','experience','toolkit','beyond','contact'].forEach(id=>{ const el=document.getElementById(id); if(el) io.observe(el); });
+  ['fit','research','press','publications','presentations','experience','toolkit','beyond','contact'].forEach(id=>{ const el=document.getElementById(id); if(el) io.observe(el); });
 })();
 
 // Hero field: cells advect in Poiseuille flow, v(y) = vmax * (1 - (2y/h - 1)^2); the pointer nudges cells aside
